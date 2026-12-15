@@ -30,4 +30,12 @@ body .adlayout .adrail{background:#fcf2e4;border-color:#d9bca1}.placement a,.reg
  else content.append(el('p',keys.length?'이 날짜에 등록된 브리핑이 없습니다.':'첫 브리핑을 기다리고 있습니다.','waiting'));return card}));grid.append(...cards);return group}
  async function render(){const token=++revision,start=Math.max(0,days.indexOf(dates.value));const visible=days.length?days.slice(start,start+5):[''];const groups=await Promise.all(visible.map(dayGroup));if(token===revision)reports.replaceChildren(...groups)}
  async function init(){const r=await fetch('./briefs.json');if(!r.ok)throw Error();keys=await r.json();dates.replaceChildren();days=[...new Set(keys.map(k=>k.split('/')[0]))].sort().reverse();for(const day of days)dates.add(new Option(day,day));if(!keys.length)dates.add(new Option('기록 없음',''));dates.disabled=!keys.length;dates.onchange=render;await render()}init().catch(()=>{dates.replaceChildren(new Option('조회 실패',''));reports.textContent='기록을 불러오지 못했습니다. 새로고침해 주세요.'})
-})()</script></body></html>
+})()</script><script>
+fetch('./ads.json',{cache:'no-cache'}).then(r=>r.json()).then(({ads})=>{
+ for(const rail of document.querySelectorAll('.adrail')){
+ const ad=ads[Number(rail.dataset.index)];if(!ad||!ad.title)continue;
+ let u;try{u=new URL(ad.url)}catch{continue}if(u.protocol!=='https:'||u.username||u.password)continue;
+ const a=document.createElement('a');a.href=u.href;a.textContent=ad.title;a.target='_blank';a.rel='sponsored noopener noreferrer';rail.querySelector('.placement').replaceChildren(a)
+ }
+}).catch(()=>{});
+</script></body></html>
