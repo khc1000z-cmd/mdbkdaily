@@ -1,0 +1,27 @@
+오늘 한 문장 — 한국과 일본 주식이 함께 내렸어요. 한국에서는 개장 7분 만에 일부 자동 매도 주문을 잠시 멈출 만큼 낙폭이 컸어요.
+12월 11일 오전 11시판 · 한국시간. 아래는 오전 11시까지 확인한 장중 보도 시세로, 모두 전 거래일 종가와 비교했어요. 11시 정각 체결가는 확인되지 않았어요.
+시황 TOP 3
+1. 코스피는 오전 9시 7분 5,117.26(−4.37%)에서 9시 15분 5,134.54(−4.05%)로 낙폭을 조금 줄였어요. 코스닥은 9시 9분 703.09(−4.18%)였어요.
+https://www.yna.co.kr/amp/view/AKR20261211036351008
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22bar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22KOSPI%2009%3A07%22%2C%22KOSPI%2009%3A15%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Change%20(%25)%22%2C%22data%22%3A%5B-4.37%2C-4.05%5D%7D%5D%7D%7D
+2. 일본 닛케이225는 오전 10시 58,180.67(−2.73%)이었어요. 도쿄 프라임 시장에서는 오른 종목 203개보다 내린 종목 1,293개가 훨씬 많았어요.
+https://s.kabutan.jp/news/n202612110445/
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22bar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Nikkei%2010%3A00%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Change%20(%25)%22%2C%22data%22%3A%5B-2.73%5D%7D%5D%7D%7D
+3. 중국 본토와 홍콩은 현지 오전 10시의 시세를 확인하지 못했어요. 비교용으로만 보면 12월 10일 상하이종합 종가는 3,652.71(+0.49%), 홍콩 항셍 종가는 22,424.43(−0.08%)이었어요. 이 숫자로 오늘 움직임이나 휴장을 판단할 수 없어요.
+https://cn.investing.com/indices/shanghai-composite-historical-data
+https://stock360.hkej.com/stock
+이슈 TOP 3
+1. 한국에서 매도 사이드카가 발동했어요. 오전 9시 7분부터 컴퓨터가 정해진 규칙에 따라 내는 일부 매도 주문의 효력을 5분간 멈췄어요. 일반 주식 거래는 계속됐어요.
+https://www.youtube.com/watch?v=pcuFNMIX4QY
+이미지: https://i.ytimg.com/vi/pcuFNMIX4QY/hqdefault.jpg
+2. 반도체 대형주가 함께 내렸어요. 오전 9시 9분 삼성전자는 5.03%, SK하이닉스는 6.78% 내렸어요. 두 종목 모두 당시 코스피보다 낙폭이 컸어요.
+https://www.youtube.com/watch?v=pcuFNMIX4QY
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22bar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Samsung%22%2C%22SK%20Hynix%22%2C%22KOSPI%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Change%20(%25)%22%2C%22data%22%3A%5B-5.03%2C-6.78%2C-4.21%5D%7D%5D%7D%7D
+3. 인공지능 시설에 투자할 돈을 마련하기 어려워질 수 있다는 걱정과 미국 금리 부담을 개장 약세의 배경으로 짚은 보도가 나왔어요. 이는 가격이 내린 이유에 대한 해석이에요.
+https://np.newspim.com/news/view/20261211000161
+트렌드 TOP 3
+1. 한국에서는 큰 회사가 많은 코스피와 중소형 회사가 많은 코스닥이 모두 장 초반 4% 안팎으로 떨어졌어요.
+2. 일본에서는 오전 10시 기준 33개 업종 지수가 모두 내렸어요. 일부 기술 기업에만 하락이 집중된 모습은 아니었어요.
+3. 일본 닛케이225는 오전 9시 14분 −3.33%에서 10시 −2.73%로 하락 폭을 줄였어요. 0.60%포인트 회복했지만 전날 종가보다 여전히 낮았어요.
+https://www.traders.co.jp/index/0101
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22bar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%2209%3A14%22%2C%2210%3A00%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Change%20(%25)%22%2C%22data%22%3A%5B-3.33%2C-2.73%5D%7D%5D%7D%7D

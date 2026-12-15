@@ -1,0 +1,24 @@
+오늘 한 문장 — 미국 대표 주가지수 세 개가 모두 약 3% 내렸어요. 기술주뿐 아니라 작은 회사 주가도 함께 떨어졌어요.
+미국 12월 10일 정상 거래. 뉴욕 오후 4시(한국 12월 11일 오전 6시) 정규장 종가이며 직전 거래일 종가와 비교했어요.
+시황 TOP 3
+1. 다우 49,148.59 (−3.13%). 미국 대표 기업 30곳을 묶은 지수로 세 지수 중 가장 크게 내렸어요.
+https://fred.stlouisfed.org/series/DJIA
+이미지: https://fred.stlouisfed.org/graph/fredgraph.png?id=DJIA&cosd=2026-11-10&coed=2026-12-10
+2. S&P 500 7,046.57 (−2.91%). 대기업 약 500곳을 담은 지수로 10월 6일 최고 종가보다 9.88% 낮았어요.
+https://portfolio-terminal.com/markets/stock-market-close/december-10-2026
+이미지: https://fred.stlouisfed.org/graph/fredgraph.png?id=SP500&cosd=2026-11-10&coed=2026-12-10
+3. 나스닥 종합 23,334.34 (−3.03%). 기술 기업이 많이 속한 시장이에요.
+https://fred.stlouisfed.org/series/NASDAQCOM
+이미지: https://fred.stlouisfed.org/graph/fredgraph.png?id=NASDAQCOM&cosd=2026-11-10&coed=2026-12-10
+이슈 TOP 3
+1. 물가 발표에 관심이 쏠렸어요. 소비자물가지수는 가계가 자주 쓰는 상품과 서비스의 가격 변화를 보여줘요. 현지 보도는 물가 부담을 하락 배경 중 하나로 짚었어요.
+https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/
+이미지: https://fred.stlouisfed.org/graph/fredgraph.png?id=CPIAUCSL&cosd=2025-12-01&coed=2026-12-10
+2. 인공지능 투자비가 충분한 수익으로 돌아올지 우려가 나왔어요. 반도체 회사 중 엔비디아는 5.46% 내렸지만 브로드컴은 1.99% 올랐어요.
+3. 애플은 3.08%, 마이크로소프트는 3.56% 내렸어요. 시장 가치가 큰 기업일수록 S&P 500에 미치는 영향도 커요.
+트렌드 TOP 3
+1. 작은 회사 주식을 모은 러셀 2000도 2.99% 내렸어요.
+2. 앞으로 한 달간 예상되는 가격 흔들림을 보여주는 변동성지수(VIX)는 전날보다 5.61포인트 오른 26.34였어요.
+https://fred.stlouisfed.org/series/VIXCLS
+이미지: https://fred.stlouisfed.org/graph/fredgraph.png?id=VIXCLS&cosd=2026-11-10&coed=2026-12-10
+3. S&P 500은 지난주 마지막 종가보다 3.43% 낮지만 지난해 마지막 종가보다 2.94% 높아요.
