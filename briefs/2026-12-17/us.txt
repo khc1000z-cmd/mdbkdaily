@@ -1,0 +1,34 @@
+오늘 한 문장
+미국 증시는 반도체 주식이 앞장서며 반등했어요. 기술 기업이 많이 담긴 나스닥은 1.48% 올랐지만, 미국 상점과 식당의 11월 매출은 전달과 거의 같았어요.
+
+2026년 12월 17일 목요일 | 미국 정규장 마감
+미국 거래일은 12월 16일 수요일이에요. 휴장 없이 뉴욕 오후 4시(한국 17일 오전 6시)에 정규 거래가 끝났어요. 아래 등락률은 모두 15일 정규장 종가와 비교했어요. 네이버페이 증권 공개 화면에서 마감 수치가 표시되지 않아 AP와 로이터의 마감 보도를 대조했어요. 장이 끝난 뒤 집계한 값이고, 시세 제공처의 전송 지연 시간은 확인되지 않았어요.
+https://stock.naver.com/
+
+시황 TOP 3
+1. S&P 500은 6,974.08로 1.17% 올랐어요. 미국 대기업 약 500곳의 주가를 모아 본 시장 점수가 하루 만에 반등했어요. 종가는 AP 집계를 썼어요. 로이터의 초기 마감 수치와는 0.01포인트 차이가 있어요.
+https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22S%26P%20500%22%2C%22Nasdaq%22%2C%22Dow%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Dec%2016%20vs%20Dec%2015%20(%25)%22%2C%22data%22%3A%5B1.17%2C1.48%2C0.43%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+2. 나스닥 종합은 23,448.50으로 1.48% 올랐어요. 세 지수 가운데 상승 폭이 가장 컸고, 반도체 설계 기업 엔비디아도 3.4% 올랐어요.
+3. 다우는 47,916.42로 0.43% 올랐어요. 미국 대표 기업 30곳을 담은 이 지수도 올랐지만 나스닥과는 상승 폭이 1.05%포인트 차이 났어요.
+
+이슈 TOP 3
+1. 애플과 마이크론이 약 85억 달러 규모로 협력을 넓혔어요. 마이크론은 미국 버지니아 공장에서 애플 기기가 이동통신망에 연결될 때 쓰는 메모리 칩을 만들 계획이에요. 두 회사가 예상한 생산 시작 시점은 2028년이에요.
+https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Apple%20%2F%20Micron%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Financial%20commitments%20(USD%20billions)%22%2C%22data%22%3A%5B8.5%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+2. 미국 상점과 식당의 11월 매출은 7,487억 달러였어요. 인구조사국 잠정치로는 10월과 거의 같고 1년 전보다 6.2% 많았어요. 가격 변화를 빼지 않은 금액이라 팔린 물건 수가 그만큼 늘었다고 볼 수는 없어요.
+https://www.census.gov/retail/sales.html
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22vs%20October%22%2C%22vs%20Nov%202025%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22US%20retail%20and%20food%20sales%20growth%20(%25)%22%2C%22data%22%3A%5B0%2C6.2%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+3. 미국 기업 활동은 커졌지만 속도는 느려졌어요. 기업에 물어 경기를 살피는 종합 구매관리자지수(PMI) 잠정치가 11월 53.7에서 12월 51.3으로 내려왔어요. 이 조사에서는 50보다 높으면 전달보다 기업 활동이 늘었다는 뜻이에요.
+https://www.investing.com/news/economy-news/us-business-activity-slows-sharply-as-factory-output-contracts-survey-shows-5090427
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22November%22%2C%22December%20flash%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22US%20composite%20PMI%20(50%20%3D%20no%20change)%22%2C%22data%22%3A%5B53.7%2C51.3%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+
+트렌드 TOP 3
+1. 반도체 기업의 상승 폭이 두드러졌어요. 미국 주요 반도체 회사를 묶은 필라델피아 반도체지수는 약 6% 뛰었어요. 나스닥 전체 상승률의 약 네 배예요.
+https://www.lse.co.uk/news/us-stocks-us-stocks-rally-powered-by-tech-shares-4fljn2n6oi9eybr.html
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Semiconductors%22%2C%22Nasdaq%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Dec%2016%20change%20(%25)%22%2C%22data%22%3A%5B6%2C1.48%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+2. 지역 은행 주식은 긴 하락 뒤 조금 올랐어요. 미국 지역 은행을 묶은 KBW 지수는 12거래일 연속 하락한 뒤 0.5% 반등했어요. 이전 손실을 얼마나 회복했는지는 하루 등락률만으로 알기 어려워요.
+3. 항공주는 반도체주와 달리 내렸어요. 같은 날 유가가 올랐어요. 항공사는 비행기 연료를 사야 해서 기름값 상승이 비용 부담이 될 수 있어요. 이는 업종 차이를 이해하는 한 가지 해석이에요.
+
+한국 검색 관심 | 12월 17일 오전 8시 3분 기준 Google 트렌드 대한민국의 지난 24시간 급상승 공개 목록을 살폈어요. 오늘 관심이 높아졌고 위 미국 시장 뉴스와 직접 연결된다고 확인할 수 있는 경제 용어는 없어 생략했어요.
+https://trends.google.co.kr/trending?geo=KR
