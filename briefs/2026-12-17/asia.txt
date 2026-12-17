@@ -1,0 +1,37 @@
+오늘 한 문장
+한국과 일본에서는 반도체 관련 주식이 시장을 끌어올렸어요. 중국 상하이 지수는 전날보다 조금 높았고, 홍콩 항셍은 낮았어요.
+
+2026년 12월 17일 목요일 | 아시아 오전 11시 브리핑
+네 시장 모두 오늘 정규 거래를 열었어요. 지수는 여러 회사의 주가를 묶어 시장의 움직임을 보여 주는 숫자예요. 등락률은 각 시장의 12월 16일 정규장 마지막 값과 비교했어요. 11시 정각 값을 모두 확보하지 못해 한국시간 11시 이전에 확인된 값과 실제 시각을 함께 적었어요. 일본은 한국과 시각이 같고 중국 본토·홍콩은 한 시간 느려요.
+
+시황 TOP 3
+1. 코스피는 10시 43분 5,139.80(+1.99%)이었어요. 5,192.30으로 출발해 9시 20분 5,117.25까지 상승 폭을 줄였다가 일부 회복했어요.
+https://polling.finance.naver.com/api/realtime?query=SERVICE_INDEX:KOSPI
+https://www.yna.co.kr/view/AKR20261217037751008
+이미지: https://img3.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703010001300_P4.jpg
+2. 일본 닛케이225는 9시 15분 58,855.07에서 10시 59,011.50(+1.69%)으로 올랐어요. 일본 대표 기업 225곳을 담은 지수가 한 시간 안에 59,000선을 넘어섰어요.
+https://www.kumanichi.com/articles/2069633
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%2209%3A15%22%2C%2210%3A00%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Nikkei%20225%20(points)%22%2C%22data%22%3A%5B58855.07%2C59011.5%5D%2C%22backgroundColor%22%3A%22%234a7688%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+3. 상하이종합은 10시 57분 분봉에서 3,628.14(+0.17%)였어요. 첫 가격 3,627.66에 가까웠어요. 홍콩 항셍은 10시 35분 21,809.60(-0.67%)으로, 첫 가격 21,842.30에서 더 내려갔어요.
+https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh000001
+https://qt.gtimg.cn/q=hkHSI
+
+이슈 TOP 3
+1. 한국 반도체 대형주가 나란히 올랐어요. 9시 20분 삼성전자는 2.18%, SK하이닉스는 3.23% 상승했어요. 전날 미국에서는 필라델피아 반도체지수가 5.99% 올랐어요. 두 시장에서 같은 업종이 강했다는 점을 확인할 수 있어요.
+2. 일본에서는 반도체 검사 장비를 만드는 어드반테스트의 영향이 컸어요. 10시까지 닛케이225가 전날보다 978.39포인트 오르는 동안 이 회사 한 곳이 약 231포인트를 보탰어요. 전체 상승 폭의 약 4분의 1이에요.
+https://s.kabutan.jp/news/n202612170358/
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Advantest%22%2C%22Other%20stocks%20combined%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Nikkei%20gains%20by%2010%3A00%20(points)%22%2C%22data%22%3A%5B230.85%2C747.54%5D%2C%22backgroundColor%22%3A%22%234a7688%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+3. 홍콩에서는 지수가 내려도 거래를 재개한 두 회사의 주가는 뛰었어요. 현지 개장 가격 기준으로 아리빙서비스는 약 41%, 오르부스니치(업취의료)는 약 68% 올랐어요. 두 곳 모두 주식을 사들여 상장을 끝내자는 제안을 받은 회사예요.
+https://www.bastillepost.com/hongkong/article/17412606
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22A-Living%22%2C%22OrbusNeich%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Hong%20Kong%20opening%20change%20(%25)%22%2C%22data%22%3A%5B41.48%2C68.42%5D%2C%22backgroundColor%22%3A%22%234a7688%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+
+트렌드 TOP 3
+1. 한국에선 지수가 오르는 동안 외국인 투자자는 주식을 더 많이 팔았어요. 9시 20분 코스피 시장에서 외국인의 순매도는 783억 원이었어요. 순매도는 판 금액이 산 금액보다 많았다는 뜻이에요.
+2. 상하이의 상승 폭은 장중에 달라졌어요. 10시 52분에는 3,632.95였지만 5분 뒤에는 3,628.14였어요. 전날 마감 3,622.14보다 높으면서도 몇 분 전보다는 낮아질 수 있어요.
+3. 한국에서 검색이 늘어난 ‘비야 디’는 중국 전기차·배터리 회사 비야디(BYD)를 가리켜요. 회사는 16일 말레이시아에 중국 밖 첫 플래시 충전 대표 매장을 열었다고 밝혔어요. 자동차 회사가 차를 파는 데서 충전 시설 운영까지 사업을 넓힌 사례예요.
+https://www.bydauto.kr/brand/news-view/213
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Chargers%22%2C%22Connectors%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22BYD%20Malaysia%20station%20(count)%22%2C%22data%22%3A%5B6%2C12%5D%2C%22backgroundColor%22%3A%22%234a7688%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+Google 트렌드 대한민국의 지난 24시간 급상승 목록을 17일 오전 11시 2분에 확인했어요. ‘비야 디’는 약 3시간 전부터 검색 2천 회 이상으로 표시됐어요. 이 수치는 해당 검색어에 관심이 몰린 규모를 보여 줘요. 전체 검색량 순위나 홍콩 지수의 하락 원인을 뜻하지는 않아요.
+https://trends.google.co.kr/trending?geo=KR
+
+시세 시차 | 11시와 관측 시각 사이에는 한국 약 16분, 일본 60분, 상하이 약 3분, 홍콩 약 25분의 차이가 있어요. 각 업체가 시세를 전달하는 데 걸린 시간은 확인되지 않았어요.
