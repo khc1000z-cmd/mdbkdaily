@@ -1,0 +1,33 @@
+오늘 한 문장
+엔비디아가 11.9% 뛰면서 미국 반도체주가 이틀째 상승을 이끌었고, 작은 회사들의 주가도 함께 올랐어요.
+
+2026년 12월 18일 금요일 | 미국 정규장 마감
+미국 거래일은 12월 17일 목요일이에요. 휴장 없이 뉴욕 오후 4시(한국 18일 오전 6시)에 정규 거래가 끝났어요. 지수는 여러 회사 주가의 움직임을 한 숫자로 보여 줘요. 아래 하루 등락률은 16일 정규장 종가 대비예요. 네이버페이 증권 공개 화면에서 종가가 표시되지 않아 AP 마감 집계를 사용했어요. 장 종료 후 집계한 값이며 제공처의 전송 지연 시간은 확인되지 않았어요.
+https://stock.naver.com/
+
+시황 TOP 3
+1. S&P 500은 7,196.60으로 3.19% 올랐어요. 미국 대기업 약 500곳을 담은 이 지수로는 올해 두 번째로 큰 하루 상승이었어요.
+https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22S%26P%20500%22%2C%22Nasdaq%22%2C%22Dow%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Dec%2017%20vs%20Dec%2016%20(%25)%22%2C%22data%22%3A%5B3.19%2C4.14%2C2.21%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+2. 나스닥 종합은 24,420.18로 4.14% 올랐어요. 기술 기업이 많이 들어 있는 지수가 세 지수 가운데 가장 큰 폭으로 뛰었어요.
+3. 다우는 48,973.79로 2.21% 올랐어요. 대표 기업 30곳을 담은 다우도 1,057.37포인트 상승했어요. 포인트는 지수 숫자 자체의 차이예요.
+
+이슈 TOP 3
+1. 인공지능 계산에 쓰는 반도체를 만드는 엔비디아가 11.9% 올랐어요. 로이터는 최근 두 달간 많이 내렸던 주식을 다시 사려는 움직임을 반등의 한 배경으로 봤어요.
+https://www.marketscreener.com/news/stocks-surge-nasdaq-leaps-more-than-4-as-tech-powers-rally-ce7850dddc8bfe23
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Nvidia%22%2C%22Chip%20index%22%2C%22S%26P%20500%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Dec%2017%20change%20(%25)%22%2C%22data%22%3A%5B11.9%2C8.7%2C3.19%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+2. 미국에서 실업급여를 처음 신청한 건수가 줄었어요. 12월 12일로 끝난 한 주의 잠정치는 18만 1천 건으로, 직전 주 수정치보다 1만 4천 건 적었어요. 계절마다 반복되는 변화를 조정한 수치예요.
+https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261879.pdf
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Previous%20week%22%2C%22Week%20to%20Dec%2012%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Initial%20claims%20(thousands)%22%2C%22data%22%3A%5B195%2C181%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+3. 유럽중앙은행은 주요 금리 세 가지를 각각 0.25%포인트 올리기로 했어요. 23일부터 은행이 중앙은행에 돈을 맡길 때 받는 금리는 2.50%에서 2.75%가 돼요. 중앙은행은 에너지 가격 상승이 다른 물가로 번지는 것을 줄이려는 결정이라고 설명했어요.
+https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Before%22%2C%22From%20Dec%2023%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22ECB%20deposit%20rate%20(%25)%22%2C%22data%22%3A%5B2.5%2C2.75%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+
+트렌드 TOP 3
+1. 반도체주의 상승은 이틀째 이어졌어요. 미국 주요 반도체 회사를 묶은 필라델피아 반도체지수는 하루 8.7%, 이틀 합계 15.2% 올랐어요. 한국에서는 ‘AI 버블’이 검색 관심을 모았어요. 인공지능에 대한 기대가 기업이 실제로 벌 수 있는 돈에 비해 주가를 지나치게 부풀렸는지 묻는 말이에요.
+한국시간 18일 오전 8시 4분 Google 트렌드 대한민국의 지난 24시간 목록에서 ‘ai 버블’은 검색 1천 회 이상, 약 16시간 전 시작된 급상승이 계속되는 상태였어요. 이 수치는 검색량 순위가 아니며 미국 주가가 오른 이유를 보여 주지도 않아요.
+https://trends.google.co.kr/trending?geo=KR
+2. 작은 회사들도 올랐어요. 미국 소형주를 모은 러셀 2000은 2,667.86으로 약 2.3% 상승했어요. 상승세가 대형 기술주 밖으로도 퍼졌지만 오름폭은 나스닥보다 작았어요.
+3. 같은 날 중앙은행의 선택은 갈렸어요. 영국 중앙은행은 위원 9명 중 5명의 찬성으로 기준금리를 4%에 그대로 뒀어요. 미국 주식시장 밖에서는 나라마다 돈을 빌리는 비용이 다른 방향으로 움직이고 있어요.
+https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-december-2026.pdf
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Hold%22%2C%22Other%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22UK%20rate%20decision%20(votes)%22%2C%22data%22%3A%5B5%2C4%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
