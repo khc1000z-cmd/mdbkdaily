@@ -1,0 +1,40 @@
+오늘 한 문장
+일본 닛케이225와 홍콩 항셍은 전날보다 1% 넘게 올랐고, 한국 코스피는 한때 5,200을 넘었다가 전날 마감에 가까운 수준으로 돌아왔어요.
+
+2026년 12월 18일 금요일 | 아시아 오전 11시 브리핑
+네 시장 모두 오늘 정규 거래를 열었어요. 지수는 여러 회사 주가의 움직임을 모아 보여 주는 숫자예요. 등락률은 각 시장의 12월 17일 종가와 비교했어요. 11시 정각의 네 지수를 모두 확인할 수 없어, 오전 11시 이전 시세 중 시각을 확인한 값을 적었어요. 아래 시각은 한국시간이에요. 일본 시계는 한국과 같고 중국 본토와 홍콩은 한 시간 느려요.
+
+시황 TOP 3
+1. 한국 코스피는 10시 32분 5,159.60(+0.12%)이었어요. 전날 종가 5,153.66보다 조금 낮은 5,145.57에 출발했고, 오전 고점은 5,236.44였어요. 고점에서 76.84포인트 내려온 셈이에요.
+https://polling.finance.naver.com/api/realtime?query=SERVICE_INDEX:KOSPI
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Open%22%2C%22Morning%20high%22%2C%2210%3A32%20KST%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22KOSPI%20points%22%2C%22data%22%3A%5B5145.57%2C5236.44%2C5159.6%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+2. 일본 닛케이225는 10시 41분 60,534.89(+1.29%)였어요. 60,168.13에 시작해 9시 41분 60,915.44까지 올랐다가 상승 폭을 조금 줄였어요.
+https://indexes.nikkei.co.jp/nkave
+https://indexes.nikkei.co.jp/nkave/index/profile?idx=nk225
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Open%22%2C%2209%3A41%22%2C%2210%3A41%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Nikkei%20225%20points%22%2C%22data%22%3A%5B60168.13%2C60915.44%2C60534.89%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+3. 중국 본토와 홍콩 모두 첫 가격보다 올랐어요. 상하이종합은 3,625.95로 출발해 10시 41분 3,629.90(+0.38%)이었어요. 항셍은 22,043.61로 출발해 10시 57분 22,115.96(+1.11%)이었어요.
+https://stock360.hkej.com/
+https://qt.gtimg.cn/q=hkHSI
+https://qt.gtimg.cn/q=sh000001
+
+이슈 TOP 3
+1. 일본은행의 금리 결정 회의가 17~18일 일정으로 열렸어요. 금리는 돈을 빌릴 때 내는 이자의 비율이에요. 오전 지수는 회의 결과가 확인되기 전에 관측한 값이에요.
+https://www.boj.or.jp/en/about/calendar/
+2. 미국 반도체 회사 마이크론이 뉴욕주에 250억 달러를 투자할 계획을 발표했어요. 여러 칩을 연결해 데이터를 빠르게 주고받는 고대역폭 메모리(HBM)를 조립할 시설이에요. 한국과 일본의 반도체 업종을 볼 때도 참고할 장기 투자 계획이에요.
+https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Micron%20New%20York%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Planned%20investment%20(USD%20billions)%22%2C%22data%22%3A%5B25%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+3. 홍콩의 9~11월 실업률 잠정치는 3.8%로 직전 8~10월과 같았어요. 실업률은 일할 의사가 있는 사람 가운데 일자리를 구하는 사람의 비율이에요. 항셍이 오른 날에도 고용 상황은 더 긴 기간을 놓고 읽어야 해요.
+https://www.info.gov.hk/gia/general/202612/17/P2026121700395.htm
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Aug-Oct%22%2C%22Sep-Nov%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Hong%20Kong%20unemployment%20rate%20(%25)%22%2C%22data%22%3A%5B3.8%2C3.8%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+
+트렌드 TOP 3
+1. 한국에선 지수의 아침 움직임이 마지막 등락률보다 컸어요. 10시 32분까지 코스피의 고점과 저점(5,125.33) 사이에는 111.11포인트 차이가 있었어요. +0.12%는 그사이의 가장 큰 움직임이 아니라 전날 종가와의 차이예요.
+2. 홍콩에선 기술주도 함께 올랐어요. 10시 57분 항셍기술지수는 3,592.21로 전날보다 38.24포인트(+1.08%) 높았어요. 같은 시각 항셍의 상승률(+1.11%)과 비슷했어요.
+https://stock360.hkej.com/
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Hang%20Seng%22%2C%22Hang%20Seng%20TECH%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Hong%20Kong%20change%20vs%20Dec%2017%20(%25)%22%2C%22data%22%3A%5B1.11%2C1.08%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+3. 일본은행이 살피는 경제 지표 중 하나는 ‘임금’, 곧 일한 대가로 받는 돈이에요. 일본은행은 11일 지역 기업들이 2027년도 임금 인상을 어떻게 생각하는지 다룬 보고서를 냈어요. 임금이 오르면 가계가 쓸 수 있는 돈과 기업이 부담하는 비용이 함께 달라질 수 있어요.
+https://www.boj.or.jp/research/brp/rer/rerb261211.htm
+한국 검색 관심 | 18일 오전 10시 57분 Google 트렌드 대한민국의 지난 24시간 급상승 목록에서 ‘임금’이 검색 5천 회 이상, 약 3시간 전 시작으로 표시됐어요. 전체 검색량 순위는 공개된 이 수치로 알 수 없어요. 한국에서 검색이 늘어난 이유나 일본 주가와의 인과관계도 확인되지 않았어요.
+https://trends.google.co.kr/trending?geo=KR
+
+시세 시차 | 오전 11시와 인용 시세 사이에는 한국 약 28분, 일본 19분, 상하이 19분, 홍콩 3분 차이가 있어요. 시세 업체 자체의 전송 지연 시간은 확인되지 않았어요.
