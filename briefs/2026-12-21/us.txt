@@ -1,0 +1,33 @@
+오늘 한 문장
+미국 증시가 사흘째 올랐어요. 금요일에는 반도체주의 오름세가 잦아든 사이 여행·쇼핑처럼 사람들이 형편에 따라 지출을 늘리거나 줄이는 업종이 힘을 보탰어요.
+
+2026년 12월 21일 월요일 | 미국 정규장 마감
+미국은 19~20일 주말 휴장이었고 21일 장은 아직 열리기 전이에요. 가장 최근 거래일은 18일 금요일로, 뉴욕 오후 4시(한국 19일 오전 6시)에 정규 거래가 끝났어요. 하루 등락률은 17일 종가와 비교했어요. 네이버페이 증권 공개 화면에 종가가 표시되지 않아 AP 마감 집계와 로이터 보도를 대조했어요. 아래 값은 마감 후 집계한 종가이며 시세 제공처의 전송 지연 시간은 확인되지 않았어요.
+https://stock.naver.com/
+
+시황 TOP 3
+1. S&P 500은 7,301.33(+1.46%)으로 마감했어요. 미국 대기업 약 500곳을 담은 지수가 7,300을 넘어섰고, 지수를 구성하는 11개 업종이 모두 올랐어요.
+https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22S%26P%20500%22%2C%22Nasdaq%22%2C%22Dow%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Dec%2018%20vs%20Dec%2017%20(%25)%22%2C%22data%22%3A%5B1.46%2C1.92%2C1.23%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+2. 나스닥 종합은 24,888.18(+1.92%)이었어요. 기술 기업이 많이 들어 있는 나스닥이 세 지수 가운데 하루 상승 폭이 가장 컸어요.
+3. 대표 기업 30곳을 담은 다우는 49,574.63(+1.23%)이었어요. 하루 사이 600.84포인트 올랐어요. 포인트는 지수 숫자끼리의 차이를 세는 단위예요.
+
+이슈 TOP 3
+1. 메모리 반도체 회사 마이크론은 분기 매출이 636억 1천만 달러로 직전 분기의 542억 3천만 달러보다 늘었다고 발표했어요. 다만 로이터는 앞으로 제품 수요가 약해질 수 있다는 회사 설명이 반도체주의 상승세를 누그러뜨렸다고 해석했어요.
+https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Previous%20quarter%22%2C%22Latest%20quarter%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Micron%20revenue%20(USD%20billions)%22%2C%22data%22%3A%5B54.23%2C63.61%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+2. 크루즈 여행사 카니발은 분기 배당을 33% 늘린다고 발표했고 실적 발표 뒤 주가는 약 6.5% 올랐어요. 배당은 회사가 주주에게 보유 주식 수에 따라 나눠 주는 돈이에요.
+https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Previous%22%2C%22Announced%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Quarterly%20dividend%20(previous%20%3D%20100)%22%2C%22data%22%3A%5B100%2C133%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+한국시간 21일 오전 7시 56분 Google 트렌드 대한민국의 지난 24시간 급상승 목록에서도 ‘배당’이 검색 5천 회 이상으로 표시됐어요. 검색 증가가 시작된 시점은 약 한 시간 전이에요. 전체 검색량 순위는 이 수치로 알 수 없고, 한국에서 검색이 늘어난 이유를 카니발 발표와 연결할 근거도 없어요.
+https://trends.google.co.kr/trending?geo=KR
+3. 나이키는 11월 말 끝난 분기 매출이 110억 달러로 1년 전 같은 분기보다 11% 줄었다고 발표했어요. 중국·북미 등에서 나이키 브랜드 매출이 줄었고, 주가도 약 6.7% 내렸어요.
+https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Total%20revenue%22%2C%22Wholesale%20revenue%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Nike%3A%20change%20vs%20year%20ago%20(%25)%22%2C%22data%22%3A%5B-11%2C-12%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+
+트렌드 TOP 3
+1. 상승을 이끈 업종이 달라졌어요. 미국 주요 반도체주를 묶은 필라델피아 반도체지수는 직전 이틀 합쳐 15.2% 뛰었지만 금요일엔 0.14% 올랐어요. 같은 날 여행·자동차 등을 담은 경기소비재 업종은 약 2.1% 상승했어요.
+https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-weighs-on-chip-rally-5095535
+이미지: https://quickchart.io/chart?c=%7B%22type%22%3A%22horizontalBar%22%2C%22data%22%3A%7B%22labels%22%3A%5B%22Consumer%20discretionary%22%2C%22Semiconductors%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Dec%2018%20change%20(%25)%22%2C%22data%22%3A%5B2.1%2C0.14%5D%2C%22backgroundColor%22%3A%22%23527889%22%7D%5D%7D%2C%22options%22%3A%7B%22scales%22%3A%7B%22xAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D
+2. 같은 소비 업종 안에서도 카니발과 나이키는 반대로 움직였어요. 업종 전체가 올라도 회사별 매출과 전망에 따라 개별 주식은 다르게 움직일 수 있어요.
+3. 한 주 동안은 나스닥의 회복 폭이 가장 컸어요. 11일 금요일 종가와 비교하면 나스닥은 5.51%, S&P 500은 3.33%, 다우는 1.19% 올랐어요. 다우와 S&P 500이 주간 상승으로 마무리한 건 3주 만이에요.
