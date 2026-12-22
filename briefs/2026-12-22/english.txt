@@ -1,0 +1,19 @@
+{
+  "english": "Did you hear the astronauts had to move their spacecraft to a different spot on the space station? It sounds a bit like moving your car to make room for a guest. What’s the trickiest parking job you’ve ever pulled off?",
+  "translation": "우주비행사들이 우주정거장에서 우주선을 다른 자리로 옮겨야 했다는 얘기 들었어요? 손님 자리를 내주려고 차를 옮기는 거랑 좀 비슷하게 들려요. 지금까지 성공한 주차 중에 뭐가 제일 어려웠어요?",
+  "expressions": [
+    {
+      "phrase": "make room for",
+      "meaning": "누군가나 무언가가 들어갈 자리를 내줄 때 써요.",
+      "example": "Can we scoot over and make room for one more?",
+      "translation": "우리 조금씩 옆으로 가서 한 명 더 앉을 자리를 만들까요?"
+    },
+    {
+      "phrase": "pull off",
+      "meaning": "쉽지 않은 일을 해냈을 때 써요.",
+      "example": "I didn’t think we could pull off a surprise party in such a small apartment.",
+      "translation": "이렇게 작은 아파트에서 깜짝 파티를 성공시킬 수 있을 줄 몰랐어요."
+    }
+  ],
+  "source": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/"
+}
