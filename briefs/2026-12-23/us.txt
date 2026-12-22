@@ -1,0 +1,41 @@
+오늘 한 문장
+반도체주가 밀리며 미국 증시가 나흘 만에 쉬었어요.
+
+시황 TOP 3
+1. 다우는 49,781.23으로 0.04% 내려 전날과 거의 같았어요.
+2. S&P 500은 7,318.07로 0.42% 내려 4거래일 연속 상승을 마쳤어요.
+출처: https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304
+자료 사진: 지수에 큰 영향을 준 엔비디아 본사 · Business Insider
+이미지: https://i.insider.com/698f93cfe1ba468a96ac1322?format=jpeg&width=1200
+3. 기술주가 많은 나스닥 종합은 24,745.98로 1.08% 내려 세 지수 중 낙폭이 컸어요.
+출처: https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384
+자료 사진: 반도체 회로를 만드는 ASML 장비 · TweakTown
+이미지: https://static.tweaktown.com/news/4x3/107875_intel-increases-asmls-new-high-na-euv-machine-orders-ready-for-14a-process-against-tsmc.jpg
+
+이슈 TOP 3
+1. 미국 하원이 중국으로의 첨단 칩·장비 수출을 더 제한하는 법안을 통과시켰어요. 대통령 서명이 남았어요.
+출처: https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7
+자료 사진: 미국 연방의회 의사당 · Center for Global Development
+이미지: https://www.cgdev.org/sites/default/files/2023-07/us_capitol.jpeg
+2. 엔비디아는 4.6% 내렸어요. 신용평가사 S&P 글로벌도 이 회사의 빚 갚을 능력에 대한 평가를 낮췄어요.
+출처: https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b
+자료 사진: 엔비디아 본사 · Business Insider
+이미지: https://i.insider.com/698f93cfe1ba468a96ac1322?format=jpeg&width=1200
+3. 길리어드는 혈액암 치료제가 미국에서 신속 승인을 받았다고 발표했고, 주가는 3.8% 올랐어요.
+출처: https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx
+자료 사진: 길리어드 본사 · San Francisco Chronicle
+이미지: https://s.hdnux.com/photos/01/12/16/75/19459950/5/1920x0.jpg
+
+트렌드 TOP 3
+1. S&P 500 안에서는 오른 종목이 더 많았어요. 몸집 큰 기업이 지수에서 차지하는 몫도 크기 때문이에요.
+2. 반도체주 AMD는 5.8%, 브로드컴은 2.7% 내렸어요. 같은 업종 안에서도 낙폭이 달랐어요.
+3. 한국에서는 ‘웨이퍼’ 검색이 늘었어요. 여러 칩의 회로를 한꺼번에 새기는 얇은 판이에요.
+
+검색 관측: 한국 12월 23일 오전 8시 무렵 Google 트렌드 대한민국 지난 24시간, ‘웨이퍼’ 2만 회 이상·급상승 활성. 검색량 순위나 주가 하락 원인을 뜻하지 않아요.
+https://trends.google.co.kr/trending?geo=KR
+가격 기준: 뉴욕 12월 22일(화) 오후 4시 정규장 종가(한국 23일 오전 6시). 전 거래일인 21일 종가 대비예요. 마감 후 집계치이며 장중 지연 시세와 시간외 거래는 제외했어요.
+거래 일정: 22일 정상 거래. 뉴욕 현지 24일 오후 1시 조기 종료, 25일 성탄절 휴장이에요.
+https://www.nyse.com/trade/hours-calendars
+지표: 다우|-0.04%
+지표: S&P 500|-0.42%
+지표: 나스닥 종합|-1.08%
