@@ -1,0 +1,31 @@
+오늘 한 문장
+12월 22일 아침 일본에서는 반도체주가 밀렸어요. 한국·중국 본토·홍콩은 오전 11시 수치를 확인하지 못해 전날 마감과 구분해서 읽어야 해요.
+
+시황 TOP 3
+1. 일본 닛케이225는 오전 9시 47분 61,256.81로 전날 종가보다 0.3% 내렸어요. 자동차·건설주는 올랐지만 반도체 관련주의 하락이 더 컸어요.
+출처: https://www.wsj.com/finance/stocks/nikkei-falls-0-3-dragged-by-chip-related-stocks-66c1c548
+이미지: https://pro.thestreet.com/.image/ar_4%3A3%2Cc_fill%2Ccs_srgb%2Cfl_progressive%2Cq_auto%3Agood%2Cw_1200/MjIwMjU3MTU3NzY4MDI5MjU0/asia-stock-markets.jpg
+2. 한국 코스피의 비교 기준은 21일 종가 5,290.34예요. 전 거래일보다 2.72% 올랐고, 오전에 줄었던 상승 폭이 마감까지 다시 커졌어요.
+출처: https://www.standingout.kr/news/articleView.html?idxno=2227
+이미지: https://img.khan.co.kr/news/2024/03/04/news-p.v1.20240304.58a269f4951c46ea9c39d5d9aa279749.jpeg
+3. 중국 상하이종합은 전날 3,624.26(+0.12%), 홍콩 항셍은 22,214.80(+0.95%)에 마쳤어요. 전날에는 홍콩 쪽 오름폭이 더 컸어요.
+출처: https://www.brecorder.com/news/40454663/china-and-hk-stocks-rise-joining-regional-gains
+이미지: https://media.assettype.com/thequint%2F2015-03%2F156df17d-b208-47b1-9e7f-6dfc31d04268%2FRTR4QVTG.jpg?auto=format%2Ccompress&fmt=webp&w=720
+
+이슈 TOP 3
+1. 미국 대표 대기업 지수인 S&P 500은 간밤에 반등을 이어갔지만 미국 반도체 지수는 4거래일 만에 내렸어요. 아시아 기술주를 살필 때 두 지수가 주는 신호가 달랐어요.
+출처: https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-stocks-muted-in-early-trade-after-us-rally/articleshow/136936040.cms
+이미지: https://img.khan.co.kr/news/2024/03/04/news-p.v1.20240304.58a269f4951c46ea9c39d5d9aa279749.jpeg
+2. 일본에서는 엔화 약세에 정부가 어떻게 대응할지도 관심사였어요. 엔화 약세는 같은 엔화로 살 수 있는 달러가 줄었다는 뜻이에요. 수입품을 사는 기업에는 비용 부담이 될 수 있어요.
+3. 전날 아시아에서는 미·중이 컴퓨팅과 반도체 문제를 논의했다는 소식이 전해졌어요. 일본 소프트뱅크그룹은 그날 8% 올랐어요.
+출처: https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd
+이미지: https://pro.thestreet.com/.image/ar_4%3A3%2Cc_fill%2Ccs_srgb%2Cfl_progressive%2Cq_auto%3Agood%2Cw_1200/MjIwMjU3MTU3NzY4MDI5MjU0/asia-stock-markets.jpg
+
+트렌드 TOP 3
+1. 일본에서는 전날 강했던 기술주와 오늘 아침 강했던 자동차·건설주의 흐름이 달랐어요. 지수 하나만 보면 그 안에서 어떤 회사들이 올랐는지 놓칠 수 있어요.
+2. 홍콩에서는 전날 기술주 지수가 약 2.5% 올라 전체 지수보다 더 많이 움직였어요. 기술 기업만 골라 묶으면 시장 전체와 다른 모습이 나타나요.
+3. 한국에서는 SK하이닉스에 대한 검색 관심이 커졌어요. SK하이닉스는 컴퓨터가 정보를 기억하도록 돕는 메모리 반도체를 만드는 회사예요. 오전 11시 브리핑에서 조회한 Google 트렌드 대한민국 지난 24시간 표시는 검색 2만 회 이상, 평소 대비 900% 증가였어요. 급상승 지표이며 주가가 오른 이유나 전체 검색 순위를 뜻하지 않아요.
+출처: https://trends.google.co.kr/trending?geo=KR
+
+자료 기준: 2026년 12월 22일 화요일 한국시간 오전 11시(일본 11시, 상하이·홍콩 10시). 네 시장 모두 거래 일정상 정규 거래일이에요. 정확히 11시의 지수·등락률과 시세 제공 지연 시간은 확인되지 않았어요. 일본 관측치는 기준보다 73분 앞선 값이에요. 나머지 세 시장 수치는 21일 정규장 마감이며 등락률은 18일 종가 대비예요. 사진은 시장을 설명하는 자료 사진이에요.
+네이버페이 증권: https://stock.naver.com/
