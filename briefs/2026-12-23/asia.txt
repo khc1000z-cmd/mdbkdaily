@@ -1,0 +1,38 @@
+오늘 한 문장
+홍콩·한국은 오르고 일본·상하이는 내렸어요.
+
+시황 TOP 3
+1. 홍콩 항셍은 1.6% 올랐지만 중국 본토 상하이종합은 0.2% 내려 두 시장의 방향이 갈렸어요.
+출처: https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d
+자료 사진 출처: https://news.rthk.hk/rthk/en/component/k2/1815118-20250725.htm
+이미지: https://newsstatic.rthk.hk/images/mfile_1815118_2_20250725174936.jpg
+2. 한국 코스피는 5,200.64(+0.53%)로 출발해 9시 9분 +1.88%, 10시 57분 보도에서는 +0.9%였어요.
+출처: https://en.yna.co.kr/view/AEN20261223001100320
+자료 사진 출처: https://www.koreatimes.co.kr/economy/20250612/foreigners-snap-9-month-selling-streak-of-korean-stocks-in-may
+이미지: https://newsimg.koreatimes.co.kr/2025/06/12/f552622c-b693-49c6-9f6b-8649bb803bae.jpg
+3. 일본 닛케이225는 60,842.49로 출발했고 9시 10분 −0.3%에서 10시 57분 보도 기준 −0.9%로 낙폭이 커졌어요.
+출처: https://s.kabutan.jp/news/n202612230241/
+자료 사진 출처: https://www.bloomberg.com/news/articles/2013-07-15/tokyo-exchange-merges-with-osaka-to-form-world-s-no-3
+이미지: https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9.4unUKtgeM/v1/-1x-1.webp
+
+이슈 TOP 3
+1. 미국 의회가 중국 등에 첨단 반도체 판매를 더 제한하는 법안을 통과시켰고, 대통령 서명 여부가 남았어요.
+출처: https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7
+자료 사진 출처: https://www.bronnergroup.com/
+이미지: https://images.squarespace-cdn.com/content/v1/61a51a16ad58830d92ddd786/b501c53a-03c0-481b-9b75-e8f3a71ba284/louis-velazquez-XWW746i6WoM-unsplash.jpg
+2. 한국에서는 9시 9분 외국인과 기관이 합쳐 1,832억 원어치 더 샀어요. 외국인은 전날까지 13거래일 연속 더 많이 팔았어요.
+출처: https://tv.edaily.co.kr/News/NewsRead?Kind=257&NewsId=02889686645681472
+3. 일본에서는 9시 10분 반도체 장비사 도쿄일렉트론이 2.1%, 소프트뱅크그룹이 3.1% 내렸어요.
+출처: https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf
+자료 사진 출처: https://www.tel.co.jp/ir/personal/
+이미지: https://www.tel.co.jp/ir/personal/pv8va20000001grb-img/aamubk00000007os.jpg
+
+트렌드 TOP 3
+1. 한국 장 초반에는 삼성전자와 SK하이닉스가 올랐어요. 일본 반도체 관련주와 다른 흐름이에요.
+2. 한국에서는 장 초반 금속 업종도 3.45% 올랐어요. 상승세가 반도체 밖으로도 번졌어요.
+3. 한국에서 ‘웨이퍼’ 검색이 늘었어요. 칩 여러 개의 회로를 한꺼번에 새기는 얇은 판이에요.
+
+검색 기준: 12월 23일 한국시간 11시 무렵 Google 트렌드 대한민국 지난 24시간. 웨이퍼 검색 2만 회 이상, 평소 대비 1,000% 증가로 표시됐어요. 급상승 지표이며 전체 검색 순위나 주가 변동 원인을 뜻하지 않아요.
+https://trends.google.co.kr/trending?geo=KR
+시세 기준: 2026년 12월 23일 수요일 한국시간 11시 브리핑. 네 시장 모두 거래 중이었어요. 네 지수 비교는 10시 57분(상하이·홍콩 9시 57분) 발행된 같은 보도의 장중 등락률이며 22일 각 시장 종가 대비예요. 정확한 호가 시각과 전송 지연은 공개되지 않았어요. 11시 정각 수치가 검증되지 않아 그래프는 생략했어요.
+https://stock.naver.com/
