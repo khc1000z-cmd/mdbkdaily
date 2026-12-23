@@ -1,0 +1,19 @@
+{
+  "english": "I saw a report about tourists taking reindeer sleigh rides in Finnish Lapland for Christmas. It sounds like a nice way to get away from it all, especially after a busy year. Would you rather spend the holidays somewhere snowy or somewhere warm?",
+  "translation": "핀란드 라플란드에서 관광객들이 크리스마스를 맞아 순록 썰매를 탄다는 보도를 봤어요. 특히 바쁜 한 해를 보낸 뒤 일상에서 벗어나기에 좋은 방법 같아요. 연휴를 눈이 내리는 곳에서 보내고 싶으세요, 아니면 따뜻한 곳에서 보내고 싶으세요?",
+  "expressions": [
+    {
+      "phrase": "Get away from it all",
+      "meaning": "일상과 스트레스에서 벗어나다. 휴식이나 여행에 관해 이야기할 때 사용.",
+      "example": "I sometimes go hiking just to get away from it all.",
+      "translation": "저는 가끔 일상에서 벗어나려고 등산을 가요."
+    },
+    {
+      "phrase": "Would you rather A or B?",
+      "meaning": "A와 B 중 어느 쪽을 더 선호하세요? 상대방의 취향을 물을 때 사용.",
+      "example": "Would you rather cook at home or eat out tonight?",
+      "translation": "오늘 저녁에는 집에서 요리하고 싶으세요, 아니면 외식하고 싶으세요?"
+    }
+  ],
+  "source": "https://www.yahoo.com/news/videos/ap-top-stories-december-23-120101949.html"
+}
