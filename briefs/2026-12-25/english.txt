@@ -1,0 +1,19 @@
+{
+  "english": "I heard the US and China agreed to extend their trade truce for another six months. Hopefully, that'll take some pressure off consumers, especially with the cost of living being so high. Have you been cutting back on anything lately?",
+  "translation": "미국과 중국이 무역 휴전을 6개월 더 연장하기로 했다고 들었어요. 생활비가 워낙 높은 상황이라 소비자들의 부담이 조금이나마 줄었으면 좋겠네요. 요즘 지출을 줄이고 있는 것이 있나요?",
+  "expressions": [
+    {
+      "phrase": "Take some pressure off",
+      "meaning": "부담이나 압박을 덜어주다. 경제적 부담이나 일상생활의 스트레스에도 사용합니다.",
+      "example": "Having my parents help with the kids really takes some pressure off.",
+      "translation": "부모님이 아이들을 돌봐주시면 정말 부담이 줄어들어요."
+    },
+    {
+      "phrase": "Cut back on ~",
+      "meaning": "~을 줄이다, 절제하다. 소비, 음식, 생활 습관 등을 줄일 때 사용합니다.",
+      "example": "I'm trying to cut back on coffee and get more sleep.",
+      "translation": "커피를 줄이고 잠을 더 자려고 노력하고 있어요."
+    }
+  ],
+  "source": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+}
