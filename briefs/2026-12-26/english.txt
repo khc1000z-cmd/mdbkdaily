@@ -1,0 +1,19 @@
+{
+  "english": "Hundreds of people in Dublin went for a Christmas Day swim to raise money for charity. I don't know if I'd be up for a swim in December, but it's nice to see people coming together for a good cause. Have you ever done anything like that?",
+  "translation": "더블린에서는 수백 명이 자선기금을 모으기 위해 크리스마스에 바다 수영을 했대요. 제가 12월에 수영할 마음이 생길지는 모르겠지만, 좋은 일을 위해 사람들이 함께하는 모습은 보기 좋네요. 그런 일을 해본 적 있으세요?",
+  "expressions": [
+    {
+      "phrase": "Be up for ~",
+      "meaning": "~할 마음이 있다, ~할 의향이 있다. 가벼운 제안이나 새로운 활동에 대한 의향을 표현할 때 사용합니다.",
+      "example": "Are you up for grabbing a bite after work?",
+      "translation": "퇴근 후에 간단히 뭐 좀 먹을래요?"
+    },
+    {
+      "phrase": "For a good cause",
+      "meaning": "좋은 목적을 위해, 뜻깊은 일을 위해. 자선 활동이나 의미 있는 행동을 설명할 때 사용합니다.",
+      "example": "I bought a few raffle tickets because it was for a good cause.",
+      "translation": "좋은 일에 쓰이는 거라 추첨권을 몇 장 샀어요."
+    }
+  ],
+  "source": "https://www.rte.ie/news/dublin/2026/1225/1604041-dublin-christmas-day-swim/"
+}
