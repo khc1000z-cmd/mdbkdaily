@@ -1,0 +1,19 @@
+{
+  "english": "I read that some companies in Europe already offer 3D video calls that make it feel like you're in the same room. It sounds like a great way to stay in touch with family overseas, but I wonder if it'll catch on. Would you use something like that?",
+  "translation": "유럽의 일부 기업이 이미 같은 방에 있는 듯한 느낌을 주는 3D 영상 통화를 제공한다는 기사를 읽었어요. 해외에 있는 가족과 연락을 유지하기에 좋은 방법 같지만, 대중화될지는 궁금하네요. 당신이라면 그런 기술을 사용하시겠어요?",
+  "expressions": [
+    {
+      "phrase": "Stay in touch with",
+      "meaning": "~와 계속 연락하고 지내다. 친구나 가족과 관계를 유지할 때 사용한다.",
+      "example": "I still stay in touch with a few friends from college.",
+      "translation": "저는 아직도 대학 친구 몇 명과 연락하고 지내요."
+    },
+    {
+      "phrase": "Catch on",
+      "meaning": "인기를 얻다, 널리 퍼지다. 새로운 유행이나 기술이 대중화될 때 사용한다.",
+      "example": "That new dance trend really caught on at my school.",
+      "translation": "그 새로운 춤이 우리 학교에서 정말 유행했어요."
+    }
+  ],
+  "source": "https://www.euronews.com/2026/12/28/could-holograms-replace-video-calls-what-is-already-possible-and-what-is-still-in-the-lab"
+}
