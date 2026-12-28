@@ -1,0 +1,38 @@
+오늘 한 문장
+한국·일본·홍콩 지수가 오전에 약세였어요.
+
+시황 TOP 3
+1. 한국 코스피는 9시 32분 5,187.76(-1.12%)으로, 개장 때(-1.40%)보다 낙폭이 줄었어요.
+출처: https://www.yna.co.kr/amp/view/AKR20261228032251008
+자료 사진 출처: https://www.koreatimes.co.kr/economy/20250612/foreigners-snap-9-month-selling-streak-of-korean-stocks-in-may
+이미지: https://newsimg.koreatimes.co.kr/2025/06/12/f552622c-b693-49c6-9f6b-8649bb803bae.jpg
+2. 일본 닛케이225는 10시 24분 60,039.84(-0.34%)였어요. 장 초반 잠깐 올랐다 다시 내렸어요.
+출처: https://ot32.qhit.net/mizuhosc/page2/main/index.aspx?F=shihyo%2Fdetail&KEY1=101&MODE=1D
+자료 사진 출처: https://www.bloomberg.com/news/articles/2013-07-15/tokyo-exchange-merges-with-osaka-to-form-world-s-no-3
+이미지: https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9.4unUKtgeM/v1/-1x-1.webp
+3. 홍콩 항셍은 개장 때 0.19% 내렸어요. 중국 본토 상하이종합의 11시 값은 확인되지 않았어요.
+출처: https://stcn.com/article/detail/4397740.html
+자료 사진 출처: https://news.rthk.hk/rthk/en/component/k2/1815118-20250725.htm
+이미지: https://newsstatic.rthk.hk/images/mfile_1815118_2_20250725174936.jpg
+
+이슈 TOP 3
+1. 한국에서 외국인 투자자는 9시 32분까지 산 주식보다 판 주식이 1,379억 원어치 더 많았어요.
+2. 코스닥은 하락 출발 뒤 상승으로 돌아섰어요. 같은 한국 시장에서도 코스피와 방향이 갈렸어요.
+3. 홍콩은 성탄절 휴장 뒤 오늘 거래를 재개했어요. 개장 등락률의 비교 기준은 24일 종가예요.
+출처: https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-21&sc_lang=en
+자료 사진 출처: https://news.rthk.hk/rthk/en/component/k2/1815118-20250725.htm
+이미지: https://newsstatic.rthk.hk/images/mfile_1815118_2_20250725174936.jpg
+
+트렌드 TOP 3
+1. 일본 닛케이는 9시 7분 60,257.66으로 전날 거래 종가를 잠시 웃돌았어요.
+출처: https://minkabu.jp/news/4693646
+자료 사진 출처: https://www.bloomberg.com/news/articles/2013-07-15/tokyo-exchange-merges-with-osaka-to-form-world-s-no-3
+이미지: https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9.4unUKtgeM/v1/-1x-1.webp
+2. 홍콩 기술주 지수는 개장 때 0.37% 내려 대표 지수인 항셍보다 낙폭이 컸어요.
+3. 국내에선 ‘투자’ 검색이 늘었어요. 투자는 나중의 수익을 기대하고 돈을 쓰는 일이에요. 손실도 날 수 있어요.
+Google 트렌드 대한민국, 12월 28일 오전 11시 무렵 조회한 직전 24시간 기준 검색 2천 회 이상·증가율 1,000%예요. 증가율은 검색량 순위가 아니며 주가 하락의 이유로 볼 근거는 없어요.
+https://trends.google.co.kr/trending?geo=KR&hours=24
+
+거래일은 12월 28일 월요일이에요. 한국 11시는 일본 11시, 중국·홍콩 10시예요. 네 시장 모두 거래일이며 전 거래일은 한국·홍콩 24일, 일본·중국 본토 25일이에요. 위 시세는 각 관측 시각과 전 거래일 종가의 비교예요. 홍콩 개장 보도는 현지 9시 24분(한국 10시 24분)에 나왔어요. 네이버페이 증권과 보완 자료에서 11시 정각 값과 정확한 전송 지연은 검증되지 않아 그래프용 수치를 생략했어요. 상하이의 최근 확인 종가 3,557.74는 25일 값이에요.
+https://stock.naver.com/
+https://stcn.com/quotes/index/sh000001.html
