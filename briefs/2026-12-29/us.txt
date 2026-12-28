@@ -1,0 +1,42 @@
+오늘 한 문장
+기술주와 항공주가 내리고 나스닥이 밀렸어요.
+
+시황 TOP 3
+1. 기술주가 많은 나스닥 종합은 25,090.63(-0.38%)으로, 장 초반 약 1.2%였던 낙폭을 줄였어요.
+출처: https://www.latimes.com/business/story/2026-12-28/stocks-slip-following-strikes-on-cuba-pullback-in-big-tech-stocks
+자료 사진 출처: https://voicemap.me/tour/new-york-city/tellbetter-walking-tour-charging-bull-wall-street-and-the-canyon-of-heroes
+이미지: https://media.voicemap.me/uploads/sound_bite_image/image/43689/webp_full/12-13_Stock_Exchange_2048x2075.webp
+2. 미국 대기업 500곳을 담은 S&P 500은 7,418.97(-0.16%)으로 마쳤어요.
+3. 대표 기업 30곳을 담은 다우는 50,481.92(-0.11%)로 세 지수 중 가장 적게 내렸어요.
+출처: https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be
+자료 사진 출처: https://voicemap.me/tour/new-york-city/tellbetter-walking-tour-charging-bull-wall-street-and-the-canyon-of-heroes
+이미지: https://media.voicemap.me/uploads/sound_bite_image/image/43689/webp_full/12-13_Stock_Exchange_2048x2075.webp
+
+이슈 TOP 3
+1. 미국의 쿠바 공습 소식 뒤 델타항공은 0.8%, 아메리칸항공은 0.6% 내렸어요.
+출처: https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe
+자료 사진 출처: https://commons.wikimedia.org/wiki/File:Delta_Airlines_A330_Takeoff.jpg
+이미지: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Delta_Airlines_A330_Takeoff.jpg/960px-Delta_Airlines_A330_Takeoff.jpg
+2. 대형 기술주인 오라클(-1.9%)과 메타(-1.1%)가 함께 내려 지수에 부담을 줬어요.
+3. 국제 원유 가격의 기준인 브렌트유는 배럴당 90.15달러로 0.7% 내렸어요.
+출처: https://www.ksl.com/article/51654947/us-stocks-slip-following-us-strikes-on-cuba-pullback-in-big-tech-stocks
+자료 사진 출처: https://www.tbank.ru/invest/social/profile/T-Investments/8396875a-c2c4-441d-80fc-23763b70da03/
+이미지: https://invest-wmadm-feed-bucket.cdn-tinkoff.ru/dd0e5b5e-c0e8-421b-9c0e-741ad6eef285
+
+트렌드 TOP 3
+1. 반도체 기업 사이에서도 차이가 났어요. 마이크론은 1.8% 내렸지만 엔비디아는 보합, 즉 전 거래일과 같은 가격에 마쳤어요.
+출처: https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe
+자료 사진 출처: https://www.businessinsider.com/nvidia
+이미지: https://i.insider.com/698f93cfe1ba468a96ac1322?format=jpeg&width=1200
+2. 작은 회사 주식을 모은 러셀 2000도 약 0.3% 내려 대기업과 같은 방향이었어요.
+3. 국내에서도 ‘투자’ 검색이 늘었어요. 투자는 나중에 이익을 기대하고 돈을 쓰는 일로, 손실도 날 수 있어요.
+한국 12월 29일 오전 8시 무렵 Google 트렌드 대한민국 최근 24시간 기준 ‘투자’는 검색 2만 회 이상·증가율 1,000%였어요. 검색량 순위나 주가 하락의 원인을 뜻하지 않아요.
+https://trends.google.co.kr/trending?geo=KR&hours=24
+
+미국 12월 28일 월요일 정규장 종가(뉴욕 오후 4시·한국 29일 오전 6시)예요. 장중 지연 호가 대신 마감 수치를 사용했어요. 미국은 25일 성탄절, 26~27일 주말로 쉬어 전 거래일인 24일 종가와 비교했어요.
+https://stock.naver.com/
+https://www.nyse.com/markets/hours-calendars
+
+지표: 다우|-0.11%
+지표: S&P 500|-0.16%
+지표: 나스닥 종합|-0.38%
