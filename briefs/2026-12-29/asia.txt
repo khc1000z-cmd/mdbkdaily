@@ -1,0 +1,40 @@
+오늘 한 문장
+한국·일본·홍콩은 오르고 상하이는 제자리예요.
+
+시황 TOP 3
+1. 한국 코스피는 9시 21분 5,206.72(+1.32%)로, 개장 때(+0.82%)보다 오름폭이 커졌어요.
+출처: https://www.yna.co.kr/amp/view/AKR20261229037351008
+자료 사진 출처: https://www.koreatimes.co.kr/economy/20250612/foreigners-snap-9-month-selling-streak-of-korean-stocks-in-may
+이미지: https://newsimg.koreatimes.co.kr/2025/06/12/f552622c-b693-49c6-9f6b-8649bb803bae.jpg
+2. 일본 닛케이225는 9시 34분 60,559.92까지 올랐다가 10시 40분 60,390.80(+0.74%)으로 오름폭을 줄였어요.
+출처: https://news.livedoor.com/article/detail/33179059/
+자료 사진 출처: https://www.bloomberg.com/news/articles/2013-07-15/tokyo-exchange-merges-with-osaka-to-form-world-s-no-3
+이미지: https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9.4unUKtgeM/v1/-1x-1.webp
+시세: https://ot32.qhit.net/mizuhosc/page2/main/index.aspx?F=shihyo%2Fdetail&KEY1=101&MODE=1D
+3. 홍콩 항셍은 10시 33분 47초 22,569.33(+0.83%)으로 개장 지수 22,552.16을 웃돌았어요.
+출처: https://www.hstong.com/hk/quotes/10001-HSI-HK
+자료 사진 출처: https://news.rthk.hk/rthk/en/component/k2/1815118-20250725.htm
+이미지: https://newsstatic.rthk.hk/images/mfile_1815118_2_20250725174936.jpg
+
+이슈 TOP 3
+1. 중국 본토 상하이종합은 소폭 상승 출발 뒤 10시 58분 24초 3,552.96(-0.02%)으로 전날 종가 근처였어요.
+출처: https://www.hstong.com/quotes/30001-000001-SH
+자료 사진: 상하이증권거래소 건물 · Baycrest - Wikipedia user - CC-BY-SA-2.5
+자료 사진 출처: https://commons.wikimedia.org/wiki/File:Shanghai_Stock_Exchange_Building.jpg
+이미지: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Shanghai_Stock_Exchange_Building.jpg/500px-Shanghai_Stock_Exchange_Building.jpg
+2. 삼성전자는 배당락일에도 올랐어요. 배당락일은 이날부터 주식을 사면 이번 배당금을 받을 수 없는 날이에요.
+출처: https://www.coxnews.co.kr/news/articleView.html?idxno=7592
+자료 사진 출처: https://www.koreatimes.co.kr/economy/20250612/foreigners-snap-9-month-selling-streak-of-korean-stocks-in-may
+이미지: https://newsimg.koreatimes.co.kr/2025/06/12/f552622c-b693-49c6-9f6b-8649bb803bae.jpg
+3. 코스피 시장에서 개인은 1,600억 원, 외국인은 414억 원어치를 판 것보다 더 샀어요(9시 21분).
+
+트렌드 TOP 3
+1. 한국 반도체주가 반등했어요. 9시 21분 삼성전자는 1.23%, SK하이닉스는 3.53% 올랐어요.
+2. 국내에서도 ‘삼성’ 검색이 늘었어요. 관련 검색어인 삼성전자는 반도체와 스마트폰을 만드는 회사예요.
+3. 같은 시각 현대차(+1.61%)와 기아(-0.28%)는 반대로 움직였어요. 같은 업종에서도 주가 흐름은 달랐어요.
+
+검색 기준은 12월 29일 한국 오전 11시 무렵 Google 트렌드 대한민국 직전 24시간이에요. ‘삼성’ 검색은 1만 회 이상, 증가율은 1,000%였어요. 검색량 순위나 주가 상승의 원인을 뜻하지 않아요.
+https://trends.google.co.kr/trending?geo=KR&hours=24
+
+거래일은 2026년 12월 29일 화요일이며 네 시장 모두 개장했어요. 시각은 모두 한국시간, 등락률은 각 시장의 28일 종가 대비예요. 한국 11시는 중국·홍콩 현지 10시예요. 출처별 전송 지연 시간은 확인되지 않았어요. 11시 정각과 일치하지 않는 관측값은 그래프에 넣지 않았어요.
+https://stock.naver.com/
