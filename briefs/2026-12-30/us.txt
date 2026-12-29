@@ -1,0 +1,49 @@
+오늘 한 문장
+대형 기술주가 밀리며 나스닥이 가장 많이 내렸어요.
+
+시황 TOP 3
+1. 기술주가 많은 나스닥 종합은 24,936.33(-0.61%)으로 세 지수 중 가장 많이 내렸어요.
+출처: https://apnews.com/article/a258be904578b15928e8122c9aebd531
+자료 사진: 뉴욕증권거래소 외관
+자료 사진 출처: https://commons.wikimedia.org/wiki/File:NYC_NYSE.jpg
+이미지: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/NYC_NYSE.jpg/500px-NYC_NYSE.jpg
+2. 미국 대기업 500곳을 담은 S&P 500은 7,393.40(-0.34%)으로 마쳤어요.
+3. 대표 기업 30곳을 담은 다우는 50,455.94(-0.05%)로 하락폭이 가장 작았어요.
+
+이슈 TOP 3
+1. 구글은 인공지능 모델 두 개의 코드가 유출됐다고 밝혔고, 모회사 알파벳 주가는 1.6% 내렸어요.
+출처: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html
+자료 사진: 구글 본사 · The Pancake of Heaven!
+자료 사진 출처: https://commons.wikimedia.org/wiki/File:Googleplex_HQ.jpg
+이미지: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Googleplex_HQ.jpg/960px-Googleplex_HQ.jpg
+2. 반도체주가 함께 밀렸어요. 메모리를 만드는 마이크론은 4.5%, 엔비디아는 1.2% 내렸어요.
+출처: https://www.lse.co.uk/news/us-stocks-sampp-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution-3vi8c55oxg9p4u9.html
+자료 사진: 엔비디아 관련 사진
+자료 사진 출처: https://www.businessinsider.com/nvidia
+이미지: https://i.insider.com/698f93cfe1ba468a96ac1322?format=jpeg&width=1200
+3. 미국 10년물 국채 금리는 5.04%에서 5.06%로 올랐어요. 미국 정부가 돈을 빌리는 비용의 기준 중 하나예요.
+출처: https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6
+자료 사진: 미국 재무부 건물 · Loren
+자료 사진 출처: https://commons.wikimedia.org/wiki/File:US_Treasury_Building.jpg
+이미지: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/US_Treasury_Building.jpg/960px-US_Treasury_Building.jpg
+
+트렌드 TOP 3
+1. S&P 500 종목 중 약 58%가 내렸어요. 열 곳 중 여섯 곳꼴이에요.
+2. 작은 기업을 모은 러셀 2000도 0.22% 하락해 약세가 대형주 밖으로 이어졌어요.
+3. 국제 유가의 기준인 브렌트유는 배럴당 89.37달러(-0.9%)에 마쳤어요.
+출처: https://live.euronext.com/en/financial-news/oil-prices-lower-despite-gulf-tanker-attacks
+자료 사진: 텍사스 유전의 원유 펌프
+자료 사진 출처: https://commons.wikimedia.org/wiki/File:Oil_well.jpg
+이미지: https://upload.wikimedia.org/wikipedia/commons/c/ce/Oil_well.jpg
+유가 마감 집계: https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6
+
+한국 검색어 ‘은행’은 예금을 받고 돈을 빌려주는 곳이에요. 미국 장기 국채 금리는 은행 주택대출 금리에도 영향을 줄 수 있어요. 한국 12월 30일 오전 7시 57분 무렵 Google 트렌드 대한민국 직전 24시간 기준 검색 5천 회 이상, 증가율 1,000%예요. 검색량 순위나 미국 주가 하락의 원인을 뜻하지 않아요.
+https://trends.google.co.kr/trending?geo=KR&hours=24
+
+미국 12월 29일 화요일 정상 거래, 뉴욕 오후 4시(한국 30일 오전 6시) 정규장 종가예요. 등락률은 28일 정규장 종가 대비예요. 장중 지연 시세 대신 마감 집계를 사용했어요.
+https://stock.naver.com/
+https://www.nyse.com/markets/hours-calendars
+
+지표: 다우|-0.05%
+지표: S&P 500|-0.34%
+지표: 나스닥 종합|-0.61%
