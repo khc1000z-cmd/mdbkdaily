@@ -1,0 +1,19 @@
+{
+  "english": "I read that a puppy named Max is living at the Vatican, and the staff are sharing the responsibility of looking after him. I think having a pet around can really brighten up the day, even when things get hectic. Did you grow up with any pets?",
+  "translation": "맥스라는 강아지가 바티칸에서 지내고 있고, 직원들이 함께 돌보고 있다는 기사를 읽었어요. 아무리 정신없이 바쁜 날에도 반려동물이 곁에 있으면 하루가 한결 밝아질 수 있다고 생각해요. 어릴 때 반려동물을 키우셨나요?",
+  "expressions": [
+    {
+      "phrase": "Look after",
+      "meaning": "~을 돌보다, 챙기다. 사람이나 반려동물을 보살필 때 사용합니다.",
+      "example": "Could you look after my dog while I'm away?",
+      "translation": "제가 집을 비우는 동안 제 강아지를 돌봐주실 수 있나요?"
+    },
+    {
+      "phrase": "Brighten up the day",
+      "meaning": "하루를 기분 좋게 만들다. 소소한 일이나 사람 덕분에 기분이 좋아질 때 사용합니다.",
+      "example": "A quick call from an old friend can really brighten up the day.",
+      "translation": "오랜 친구의 짧은 전화 한 통만으로도 하루가 한결 즐거워질 수 있어요."
+    }
+  ],
+  "source": "https://m.ajupress.com/view/20261230092845013"
+}
