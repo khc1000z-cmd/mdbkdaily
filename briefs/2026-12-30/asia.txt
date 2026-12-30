@@ -1,0 +1,44 @@
+오늘 한 문장
+코스피는 밀리고 일본·홍콩은 반등했어요.
+
+시황 TOP 3
+1. 올해 한국 증시 마지막 거래일, 코스피는 하락 출발해 9시 23분 5,153.58(-1.62%)까지 밀렸어요.
+출처: https://stock.mk.co.kr/news/view/1225457
+현장 사진: 12월 30일 서울 하나은행 딜링룸 · 연합뉴스 서명곤 기자
+이미지: https://stock.mk.co.kr/photos/20261230/PYH2026123003320001300_P4.jpg
+2. 일본 닛케이225는 전날보다 낮게 출발했지만 10시 28분 60,988.22(+0.38%)로 돌아섰어요.
+출처: https://ot32.qhit.net/mizuhosc/page2/main/index.aspx?F=shihyo%2Fdetail&KEY1=101&MODE=1D
+자료 사진: 도쿄증권거래소
+자료 사진 출처: https://www.bloomberg.com/news/articles/2013-07-15/tokyo-exchange-merges-with-osaka-to-form-world-s-no-3
+이미지: https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9.4unUKtgeM/v1/-1x-1.webp
+3. 홍콩 항셍도 22,425.24로 하락 출발한 뒤 11시 00분 38초 22,554.10(+0.26%)까지 올랐어요.
+출처: https://www.hstong.com/hk/quotes/10001-HSI-HK
+자료 사진: 홍콩 증시
+자료 사진 출처: https://news.rthk.hk/rthk/en/component/k2/1815118-20250725.htm
+이미지: https://newsstatic.rthk.hk/images/mfile_1815118_2_20250725174936.jpg
+
+이슈 TOP 3
+1. 중국 상하이종합은 10시 59분 22초 3,562.53이었어요. 전날보다 0.03포인트 높아 등락률은 반올림하면 0.00%예요.
+출처: https://www.hstong.com/quotes/30001-000001-SH
+자료 사진: 상하이증권거래소 · Baycrest - Wikipedia user - CC-BY-SA-2.5
+자료 사진 출처: https://commons.wikimedia.org/wiki/File:Shanghai_Stock_Exchange_Building.jpg
+이미지: https://upload.wikimedia.org/wikipedia/commons/3/31/Shanghai_Stock_Exchange_Building.jpg
+2. 한국 코스피 시장에서 9시 23분까지 외국인은 843억 원, 기관은 2,030억 원어치를 산 것보다 더 팔았어요.
+3. 같은 시각 코스닥은 769.76(+1.04%)이었어요. 하락 출발했다가 배터리 관련주가 오르면서 상승으로 돌아섰어요.
+
+트렌드 TOP 3
+1. 한국 반도체 대형주는 약세였어요. D램 가격이 오르는 속도가 둔해질 수 있다는 전망이 나왔어요.
+2. 반면 '현대자동차'는 9시 6분 0.31% 올랐어요. 자동차를 만들어 파는 회사로, 국내 검색 관심도 커졌어요.
+출처: https://newspim.com/news/view/20261230000245
+자료 사진: 한국 주식시장
+자료 사진 출처: https://www.koreatimes.co.kr/economy/20250612/foreigners-snap-9-month-selling-streak-of-korean-stocks-in-may
+이미지: https://newsimg.koreatimes.co.kr/2025/06/12/f552622c-b693-49c6-9f6b-8649bb803bae.jpg
+3. 코스닥 배터리 소재 기업인 에코프로비엠(+4.89%)과 에코프로(+4.08%)는 9시 23분 지수보다 더 올랐어요.
+
+한국 12월 30일 오전 11시 무렵 Google 트렌드 대한민국 직전 24시간 기준 ‘현대자동차’ 검색은 2천 회 이상, 증가율은 700%였어요. 검색량 순위나 주가 상승의 원인을 뜻하지 않아요.
+https://trends.google.co.kr/trending?geo=KR&hours=24
+
+거래일은 2026년 12월 30일 수요일이며 네 시장 모두 개장했어요. 시각은 모두 한국시간이고 등락률은 29일 각 시장 종가 대비예요. 한국 11시는 중국·홍콩 현지 10시예요. 시세 전송 지연은 확인되지 않았어요. 홍콩만 11시 00분대 관측이라 그래프에 넣었어요(정각보다 38초 뒤). 나머지는 표기한 시각의 장중 참고값이에요.
+https://stock.naver.com/
+
+지표: 항셍|+0.26%
