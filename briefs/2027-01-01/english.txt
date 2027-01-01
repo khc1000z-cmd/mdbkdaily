@@ -1,0 +1,19 @@
+{
+  "english": "I saw that Sydney rang in the new year with its biggest fireworks show yet. There's something nice about starting the year with a clean slate, even if nothing really changes overnight. Do you usually make New Year's resolutions?",
+  "translation": "시드니가 역대 최대 규모의 불꽃놀이로 새해를 맞았다는 소식을 봤어요. 하룻밤 사이에 실제로 달라지는 건 없더라도 새로운 마음으로 한 해를 시작하는 건 기분 좋은 일이죠. 보통 새해 목표를 세우세요?",
+  "expressions": [
+    {
+      "phrase": "Ring in the new year",
+      "meaning": "새해를 축하하며 맞이하다.",
+      "example": "We rang in the new year at home with friends.",
+      "translation": "친구들과 집에서 새해를 맞았어요."
+    },
+    {
+      "phrase": "Start with a clean slate",
+      "meaning": "지난 일을 뒤로하고 새롭게 시작하다.",
+      "example": "After our argument, we decided to start with a clean slate.",
+      "translation": "다툰 뒤 우리는 새로운 마음으로 다시 시작하기로 했어요."
+    }
+  ],
+  "source": "https://apnews.com/article/8c0870b9549ec039b8c807495641ce02"
+}
